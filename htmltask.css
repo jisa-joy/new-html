@@ -1,0 +1,746 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f4; /* Light greenish tint from your image */
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #ffffff;
+}
+
+/* Logo Styling */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    height: 170pxpx;
+    width: 300px;
+    margin-top: 20px;
+}
+
+.logo-text h1 {
+    margin: 0;
+    font-size: 32px;
+    line-height: 1;
+}
+
+.logo-text p {
+    margin: 0;
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+/* Nav Pill Styling */
+.nav-pill {
+    background: white;
+    padding: 10px 40px;
+    border-radius: 50px; /* Creates the pill shape */
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1); /* Subtle elevation */
+}
+
+.nav-pill ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 30px 0;
+    
+}
+
+.nav-pill a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+/* Active Link State */
+.nav-pill a.active {
+    color: #2e7d32; /* Green color from screenshot */
+    border-bottom: 3px solid #2e7d32;
+    padding-bottom: 5px;
+}
+
+.nav-pill a:hover {
+    color: #2e7d32;
+}
+.college{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 50px;
+    font-family: sans-serif;
+    overflow: hidden;
+}
+        
+.container1{
+    flex: 1;
+    color: #555;
+    line-height: 1.6;
+}
+    .container2{
+        display: flex;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0,05);
+        margin-top: 30px;
+        padding: 20px;
+        width: fit-content;
+    }
+    .content{
+        padding: 0 30px;
+  border-right: 1px solid #eee;
+  text-align: left;
+    }
+    .content:last-child { border-right: none;}
+    .content span {font-size: 14px; color: #888; }
+    .content h2{ margin: 5px 0 0; font-size: 28px; color: #222;}
+    .image{
+        flex: 1;
+        position: relative;
+    }
+    .image img{
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+        border-bottom-left-radius: 250px;
+    }
+    .head{
+        color: black;
+    }
+    .founder{
+        background-color: #f6f8f5;
+        padding: 60px 10%;
+        font-family: 'Segoe UI', sans-serif;
+    }
+    .container3{
+        display: flex;
+        align-items: center;
+        gap: 80px;
+    }
+    .image2{
+        flex: 1;
+        position: relative;
+        max-width: 400px;
+    }
+    .decorative{
+        position: absolute;
+        top: 20px;
+        left: -20px;
+        width: 100%;
+        height: 100%;
+        border: 1px solid #d1d1d1;
+        z-index: 1;
+    }
+    .photo{
+        position: relative;
+        width: 100%;
+        z-index: 2;
+        display: block;
+    }
+    .text-area{
+        flex: 1.5;
+    }
+    .text-area h1{
+        font-size: 32px;
+        margin-bottom: 20px;
+        font-weight: 700;
+    }
+    .text-area p{
+        color: #555;
+        line-height: 1.8;
+        font-size: 15px;
+        text-align: justify;
+    }
+    .popular-courses{
+        padding: 50px;
+        background-color: #f9f9f9;
+        font-family: sans-serif;
+    }
+    .header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+    .see-all{
+        color: #4CAF50;
+  text-decoration: none;
+  font-weight: bold;
+    }
+    .container{
+        display: flex;
+  gap: 20px;
+  overflow-x: auto; 
+  padding-bottom: 20px;
+    }
+    .course-card {
+  flex: 0 0 300px; /* Cards stay 300px wide and don't shrink */
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  position: relative;
+  transition: transform 0.3s ease;
+}
+.course-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h3 {
+  font-size: 1rem;
+  margin: 0 0 10px;
+  line-height: 1.4;
+}
+
+.rating {
+  color: #ff9800;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.rating-text {
+  color: #888;
+  margin-left: 5px;
+}
+
+.card-content p {
+  color: #666;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* Green Action Button */
+.arrow-btn {
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.infrastructure {
+  padding: 60px 5%;
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fbf8; /* Very light green tint */
+}
+
+/* Header & Description */
+.title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.see-all {
+  color: #4CAF50;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.infra-desc {
+  max-width: 800px;
+  color: #666;
+  line-height: 1.6;
+  margin: 20px 0 40px;
+}
+
+/* Flex layout for the main body */
+.infra-body {
+  display: flex;
+  gap: 50px;
+}
+
+/* Left Navigation Links */
+.infra-nav {
+  flex: 0 0 150px;
+}
+
+.infra-nav ul {
+  list-style: none;
+  padding: 0;
+}
+
+.infra-nav li {
+  padding: 15px 0;
+  color: #888;
+  cursor: pointer;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.infra-nav li.active {
+  color: #000;
+  font-weight: 700;
+  border-top: 1px solid #ddd; /* Subtle line as seen in screenshot */
+}
+
+/* Gallery Grid */
+.gallery-grid {
+  display: flex;
+  gap: 15px;
+  flex: 1;
+}
+
+.photo-box {
+  flex: 1;
+  border: 2px solid #4CAF50; /* Green frame around images */
+  padding: 5px;
+  background: #fff;
+}
+
+.photo-box img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+.news-section {
+  padding: 60px 5%;
+  background-color: #f4f4f4;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.header-area {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 40px;
+}
+
+.see-all {
+  color: #4CAF50;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Flex Slider */
+.news-slider {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  padding: 10px 0 30px;
+}
+
+/* Card Styling */
+.news-card {
+  flex: 0 0 300px;
+  background: white;
+  border-radius: 25px;
+  padding: 30px;
+  position: relative;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+  overflow: hidden; /* Clips the "NEW" ribbon */
+}
+
+.card-logo {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.news-card h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.2rem;
+}
+
+.date {
+  color: #999;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.news-card p {
+  color: #666;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+/* The "NEW" Ribbon */
+.badge-new {
+  position: absolute;
+  top: 15px;
+  right: -30px;
+  background: #00a884;
+  color: white;
+  padding: 5px 40px;
+  font-size: 10px;
+  font-weight: bold;
+  transform: rotate(45deg);
+}
+
+/* Bottom Arrow */
+.card-footer {
+  text-align: right;
+  margin-top: 20px;
+}
+
+.arrow {
+  font-size: 1.5rem;
+  color: #333;
+}
+.college-hero {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  padding: 50px;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+
+.content-side {
+  flex: 1;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Stats Styling */
+.stats-container {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  margin-top: 30px;
+  padding: 20px;
+  width: fit-content;
+}
+
+.stat-box {
+  padding: 0 30px;
+  border-right: 1px solid #eee;
+  text-align: left;
+}
+
+.stat-box:last-child { border-right: none; }
+
+.stat-box span { font-size: 14px; color: #888; }
+.stat-box h2 { margin: 5px 0 0; font-size: 28px; color: #222; }
+
+/* Image Curve Styling */
+.image-side {
+  flex: 1;
+  position: relative;
+}
+
+.image-side img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  /* This creates the big curve on the bottom left */
+  border-bottom-left-radius: 250px; 
+}
+.imgg{
+    width: 25px;
+    height: 25;
+}
+.news-events {
+  background-color: #f8f8f8;
+  padding: 60px 40px;
+  font-family: 'Inter', sans-serif;
+}
+
+/* Header Styles */
+.news-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.header-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.news-header h2 {
+  font-size: 42px;
+  margin: 0;
+}
+
+.see-all {
+  position: absolute;
+  right: 0;
+  color: #4CAF50;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.subtitle {
+  color: #777;
+  margin-top: 15px;
+}
+
+/* Flex Container for Cards */
+.cards-wrapper {
+  display: flex;
+  gap: 25px;
+  overflow-x: auto;
+  padding: 20px 0;
+}
+
+/* Individual Card Styling */
+.event-card {
+  flex: 0 0 320px;
+  background: white;
+  padding: 35px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+  position: relative;
+  overflow: hidden; /* Important for the ribbon */
+  transition: transform 0.3s ease;
+}
+
+.logo {
+  width: 65px;
+  margin-bottom: 25px;
+}
+
+.event-card h3 {
+  margin: 0 0 5px 0;
+  font-size: 1.25rem;
+}
+
+.date {
+  color: #aaa;
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 20px;
+}
+
+.event-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* The NEW Ribbon */
+.ribbon {
+  position: absolute;
+  top: 15px;
+  right: -35px;
+  background: #00b894;
+  color: white;
+  padding: 5px 40px;
+  font-size: 10px;
+  font-weight: bold;
+  transform: rotate(45deg);
+}
+
+/* Bottom Arrow */
+.arrow-footer {
+  position: absolute;
+  bottom: 25px;
+  right: 25px;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+.hero-container {
+    width: 100%;
+}
+
+/* Image Section with Dark Overlay */
+.video-banner {
+    position: relative;
+    height: 450px;
+    /* Replace URL with your actual image path */
+    background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), 
+                url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1350&q=80'); 
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Play Button Circle */
+.play-button {
+    width: 70px;
+    height: 70px;
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.play-button:hover {
+    transform: scale(1.1);
+    background-color: #ffffff;
+}
+
+.play-button i {
+    color: #1a1a1a;
+    font-size: 24px;
+    /* Slight margin left to visually center the triangle point */
+    margin-left: 4px; 
+}
+
+/* The Bottom Section */
+.header-section {
+    background-color: #f1f3f0; /* Light greenish-grey tint */
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.header-section h1 {
+    font-size: clamp(32px, 5vw, 56px); /* Responsive font size */
+    margin: 0;
+    color: #000;
+    letter-spacing: -1px;
+}
+.main-footer {
+    background-color: #3d3d3d;
+    color: #ffffff;
+    padding: 60px 0 20px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 0 20px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 150px;
+    margin-bottom: 30px;
+}
+
+/* Logos Styling */
+.logo-col {
+    flex: 2; /* Gives more space to the logos */
+}
+
+.logo-group {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.main-logo { height: 80px; }
+.text-logo { height: 70px; }
+.anniversary-logo { 
+    height: 60px; 
+    margin-top: 10px;
+}
+
+/* Headers and Lists */
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 15px;
+}
+
+.footer-col ul li a {
+    color: #cccccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #ffffff;
+}
+
+.bold-link {
+    font-weight: bold;
+    color: #ffffff !important;
+}
+
+/* Contact and Socials */
+.contact-col {
+    flex: 1.5;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 15px;
+    color: #cccccc;
+    font-size: 14px;
+}
+
+.contact-item i {
+    color: #4caf50; /* Green color for icons */
+    font-size: 16px;
+    margin-top: 3px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    padding-top: 10px;
+}
+
+.social-icons a {
+    color: #4caf50;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+/* Bottom Bar */
+.footer-bottom {
+    border-top: 1px solid #555;
+    margin-top: 40px;
+    padding: 20px 20px 0;
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 13px;
+    color: #bbbbbb;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+}
